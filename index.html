@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Camila Rodriguez · Diseñadora UX/UI</title>
+  <meta name="claude:search" content="Portfolio personal de una diseñadora UX/UI con forma de escritorio de computadora: carpetas que abren casos de estudio en ventanas que se arrastran, una terminal con comandos y un dock de contacto. En el celular se vuelve una pantalla de inicio con apps. Tonos crema y bordó, modo claro y oscuro, y una intro animada ilustrada.">
+  <meta name="description" content="Portfolio de Camila Rodriguez, diseñadora UX/UI y front-end. Casos: Life OS, Smart Lab y folio.">
+  <meta name="theme-color" content="#f3ece0">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=JetBrains+Mono&family=Caveat:wght@500&display=swap" rel="stylesheet">
+  <!-- Aplica el tema guardado antes de pintar, para que no parpadee -->
+  <script>
+    try { var t = localStorage.getItem('meui-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/shared.css">
+  <link rel="stylesheet" href="css/desktop.css">
+  <link rel="stylesheet" href="css/mobile.css">
+</head>
+<body>
+  <!-- Escritorio (pantallas anchas). Se completa desde js/modules/desktop.js -->
+  <main id="desktop" class="desk" aria-label="Escritorio de Camila"></main>
+
+  <!-- Pantalla de inicio (celulares). Se completa desde js/modules/mobile.js -->
+  <main id="mobile" class="phone" aria-label="Inicio de Camila"></main>
+
+  <!-- Intro en video. Se maneja desde js/modules/intro.js -->
+  <div id="intro" class="intro" hidden>
+    <video class="intro__video" muted playsinline preload="auto"></video>
+    <div class="intro__actions">
+      <button class="intro__btn" type="button" data-intro-sound aria-pressed="false">Activar sonido</button>
+      <button class="intro__btn" type="button" data-intro-skip>Saltar intro →</button>
+    </div>
+  </div>
+
+  <noscript><p style="padding:24px">Este portfolio necesita JavaScript. Escribime a camirodriguez80@outlook.es</p></noscript>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,69 @@
+/* ============================================================
+   BRIEF: formulario para clientes nuevos (brief.html)
+   ============================================================ */
+html:has(.brief-page) { background: var(--panel); }
+.brief-page { height: auto; min-height: 100%; background: var(--bg) no-repeat fixed; background-color: var(--panel); }
+.brief { max-width: 760px; margin: 0 auto; padding: 28px 24px 96px; display: flex; flex-direction: column; gap: 40px; }
+
+.brief__top { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.brief__logo { display: inline-flex; align-items: baseline; text-decoration: none; line-height: 1; }
+.brief__logo-me { font: italic 34px var(--font-serif); color: var(--accent); }
+.brief__logo-ui { font: 700 27px var(--font-sans); letter-spacing: -.04em; color: var(--ink); }
+.brief__logo-dot { font: 700 27px var(--font-sans); color: var(--accent); }
+.brief__top-right { display: flex; align-items: center; gap: 12px; }
+.brief__back { display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; font-weight: 500; text-decoration: none; }
+.brief .theme-toggle { width: 44px; height: 44px; border-radius: 50%; background: var(--glass); }
+
+.brief__head { display: flex; flex-direction: column; gap: 14px; }
+.brief__kicker { margin: 0; font: 12px var(--font-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+.brief__title { margin: 0; font: 400 clamp(44px, 8vw, 72px)/1 var(--font-serif); color: var(--ink); text-wrap: balance; }
+.brief__title em { color: var(--accent); }
+.brief__intro { margin: 0; max-width: 56ch; font-size: 17px; line-height: 1.6; color: var(--ink); }
+
+.brief__form { display: flex; flex-direction: column; gap: 28px; }
+.brief__section {
+  margin: 0; padding: 28px; border: 1px solid var(--line); border-radius: 20px;
+  background: var(--surface); display: flex; flex-direction: column; gap: 22px; min-width: 0;
+}
+.brief__legend { display: flex; align-items: baseline; gap: 12px; margin: 0; font: 400 30px/1.1 var(--font-serif); color: var(--ink); }
+.brief__num { font: 12px var(--font-mono); color: var(--accent); }
+
+.brief__field { display: flex; flex-direction: column; gap: 8px; border: 0; margin: 0; padding: 0; min-width: 0; }
+.brief__label { font-weight: 600; font-size: 15px; color: var(--ink); padding: 0; }
+.brief__req { color: var(--accent); }
+.brief__input {
+  width: 100%; min-height: 48px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px;
+  background: var(--panel); color: var(--ink); font: 16px var(--font-sans);
+  transition: border-color .2s, box-shadow .2s;
+}
+textarea.brief__input { min-height: 96px; resize: vertical; line-height: 1.5; }
+.brief__input::placeholder { color: var(--muted); }
+.brief__input:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--hover); }
+.brief__input[aria-invalid="true"] { border-color: var(--accent); }
+
+.brief__options { display: flex; flex-wrap: wrap; gap: 8px; }
+.brief__option { position: relative; }
+.brief__option input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+.brief__option span {
+  display: inline-flex; align-items: center; min-height: 44px; padding: 10px 16px; border-radius: 999px;
+  border: 1px solid var(--line); background: var(--panel); font-size: 15px; cursor: pointer;
+  transition: background .2s, color .2s, border-color .2s;
+}
+.brief__option input:checked + span { background: var(--wine); border-color: var(--wine); color: var(--cream); }
+.brief__option input:focus-visible + span { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+.brief__error { margin: 0; font-size: 14px; color: var(--accent); font-weight: 500; }
+.brief__honey { position: absolute; left: -9999px; }
+.brief__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; }
+.brief__submit { border: 0; cursor: pointer; font-size: 16px; padding: 14px 28px; }
+.brief__submit[disabled] { opacity: .6; cursor: wait; }
+.brief__hint { margin: 0; font-size: 14px; color: var(--muted); }
+
+.brief__done { display: flex; flex-direction: column; gap: 16px; padding: 48px 28px; border-radius: 20px; background: var(--surface); border: 1px solid var(--line); }
+
+@media (max-width: 600px) {
+  .brief { padding: 20px 16px 72px; gap: 32px; }
+  .brief__section { padding: 22px 18px; }
+  .brief__legend { font-size: 26px; }
+}
+@media (prefers-reduced-motion: reduce) { .brief * { transition: none !important; } }

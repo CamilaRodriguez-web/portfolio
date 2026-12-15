@@ -1,0 +1,68 @@
+/* ============================================================
+   TOKENS: colores, tipografías y medidas de todo el sitio.
+   Cambiar un color acá lo cambia en todas partes.
+   ============================================================ */
+:root {
+  /* Marca (no cambian con el tema) */
+  --wine: #6e1f2e;
+  --wine-deep: #3d0f19;
+  --cream: #f3ece0;
+  --butter: #f2e3b3;
+  --rose: #c98a96;
+  --online: #8fd19e;
+  /* Lugar oscuro para fotos y videos que faltan (igual en claro y oscuro, como una pantalla apagada) */
+  --media-dark: #17140f;
+  --media-ink: #f4f0e8;
+
+  /* Tema claro */
+  --bg: radial-gradient(circle at 60% 40%, #f2e3b3 0%, #f3ece0 60%);
+  --bg-phone: radial-gradient(circle at 70% 30%, #f2e3b3 0%, #f3ece0 65%);
+  --bar: rgba(251, 248, 242, .78);
+  --glass: rgba(251, 248, 242, .72);
+  --hover: rgba(110, 31, 46, .08);
+  --panel: #f3ece0;
+  --surface: #fbf8f2;
+  --slot: #efe5d4;
+  --line: #ddd0bf;
+  --muted: #7a6a66;
+  --accent: #6e1f2e;
+  --ink: #1f1517;
+  --shadow-rgb: 61, 15, 25;
+  --note: #fbefa6;
+  --note-top: #f3e07e;
+  --note-ink: #3a2f12;
+  --watermark: .07;
+
+  /* Tipografías */
+  --font-sans: 'DM Sans', system-ui, sans-serif;
+  --font-serif: 'Instrument Serif', Georgia, serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --font-hand: 'Caveat', cursive;
+
+  /* Movimiento */
+  --ease-out: cubic-bezier(.2, .9, .3, 1);
+  --ease-pop: cubic-bezier(.2, .9, .3, 1.25);
+
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --bg: radial-gradient(circle at 60% 40%, #3a141d 0%, #170b0e 65%);
+  --bg-phone: radial-gradient(circle at 70% 30%, #3a141d 0%, #170b0e 70%);
+  --bar: rgba(28, 16, 19, .78);
+  --glass: rgba(36, 20, 24, .72);
+  --hover: rgba(242, 227, 179, .08);
+  --panel: #2b181d;
+  --surface: #211317;
+  --slot: #2b181d;
+  --line: #3a2328;
+  --muted: #b8a29c;
+  --accent: #e08a9c;
+  --ink: #f3ece0;
+  --shadow-rgb: 0, 0, 0;
+  --note: #e9dc8a;
+  --note-top: #d9c865;
+  --watermark: .09;
+
+  color-scheme: dark;
+}

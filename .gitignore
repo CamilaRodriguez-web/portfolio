@@ -1,0 +1,17 @@
+# Se sube solo el sitio. Estas carpetas y archivos quedan en tu compu.
+
+# Material de trabajo (no lo usa el sitio)
+design/
+behance/
+instagram/
+_figma/
+_to_delete/
+
+# Instrucciones y configuración de Claude Code
+CLAUDE.md
+.claude/
+
+# Archivos del sistema
+desktop.ini
+Thumbs.db
+.DS_Store
