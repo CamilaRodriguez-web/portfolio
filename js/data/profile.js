@@ -9,11 +9,11 @@ export const profile = {
   location: 'Tres Arroyos, AR',
   available: true,
   availableText: 'Disponible para proyectos',
-  email: 'camirodriguez80@outlook.es',
+  email: 'meuidesign@outlook.com',
   brief: 'brief.html', // formulario para clientes nuevos
   // Clave gratis de web3forms.com para recibir el brief por mail sin abrir el correo del cliente.
   // Vacía: el formulario arma un mail con las respuestas para que el cliente lo envíe.
-  briefKey: '',
+  briefKey: '4d3f9896-43c3-4177-b161-7bf776f0bba3',
   cv: '#', // link al PDF del CV
   about: 'Diseño interfaces claras y las llevo a código. Estudio programación en la UPSO y creo contenido para marcas desde Tres Arroyos.',
   note: {
